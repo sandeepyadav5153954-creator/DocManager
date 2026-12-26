@@ -5,6 +5,7 @@ A web-based PDF document management application built with **Python and Streamli
 The application allows users to store PDF documents along with tags, descriptions, and lecture dates, making document management easier and more efficient. It also includes a search interface and an analytics dashboard for exploring stored document data.
 
 🔗 **Live Demo:** [Smart PDF Document Manager](https://docmanager-kwqcvchvgs25fadbgbrgua.streamlit.app/)
+
 Note: The application may take 15–20 seconds to wake up if it has been idle on Streamlit Community Cloud.
 
 💻 **GitHub Repository:** [DocManager](https://github.com/sandeepyadav5153954-creator/DocManager)
@@ -181,16 +182,6 @@ The application is deployed using **Streamlit Community Cloud**.
 
 ---
 
-## 🔮 Future Improvements
-
-- Implement user authentication and role-based access control.
-- Add full-text search within PDF documents.
-- Introduce advanced filtering and sorting options.
-- Improve cloud-based file storage and database persistence.
-- Add document download and sharing functionality.
-- Enhance analytics with more interactive visualizations.
-- Add AI-powered document summarization and question answering.
-
 ---
 
 ## 👨‍💻 Author
@@ -200,7 +191,7 @@ The application is deployed using **Streamlit Community Cloud**.
 MSc Mathematics and Scientific Computing | Aspiring Data Scientist 
 
 - GitHub: [sandeepyadav5153954-creator](https://github.com/sandeepyadav5153954-creator)
-- LinkedIn: [Add your LinkedIn profile](https://www.linkedin.com/)
+- LinkedIn: [sandeep-yadav-b510773b3/](https://www.linkedin.com/)
 
 ---
 
