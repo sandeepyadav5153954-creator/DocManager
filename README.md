@@ -191,7 +191,7 @@ The application is deployed using **Streamlit Community Cloud**.
 MSc Mathematics and Scientific Computing | Aspiring Data Scientist 
 
 - GitHub: [sandeepyadav5153954-creator](https://github.com/sandeepyadav5153954-creator)
-- LinkedIn: [sandeep-yadav-b510773b3/](https://www.linkedin.com/)
+- LinkedIn: [sandeep-yadav-b510773b3](https://www.linkedin.com/sandeep-yadav-b510773b3]
 
 ---
 
