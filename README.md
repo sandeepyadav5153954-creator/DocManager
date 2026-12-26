@@ -28,7 +28,7 @@ Note: The application may take 15–20 seconds to wake up if it has been idle on
 
 ---
 
-## 📸 Application Screenshots
+## 📸 Application Showcase
 
 ### 1. PDF Upload Interface
 
